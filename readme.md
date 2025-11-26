@@ -41,8 +41,8 @@ Docker Compose est un outil permettant de définir et d'exécuter des applicatio
 
 1. Cloner le dépôt :
 ```bash
-git clone https://github.com/AbadAidjah/SUPNUM_TD1_23060.git
-cd SUPNUM_TD1_23060 
+git clone https://github.com/AbadAidjah/SUPNUM_TD1_23017.git
+cd SUPNUM_TD1_23017 
 git checkout REST
 ```
 
@@ -75,8 +75,8 @@ docker-compose down
 
 1. Cloner le dépôt :
 ```bash
-git clone https://github.com/AbadAidjah/SUPNUM_TD1_23060.git
-cd SUPNUM_TD1_23060
+git clone https://github.com/AbadAidjah/SUPNUM_TD1_23017.git
+cd SUPNUM_TD1_23017
 git checkout REST
 ```
 
@@ -424,7 +424,7 @@ psql -h localhost -p 5432 -U postgres -d td1
 
 ## Auteur
 
-**Matricule** : Abad Aidjah  
+**Matricule : 23017 Sidatt Belkhair  
 **Branche** : REST  
 **Établissement** : SUPNUM
 
